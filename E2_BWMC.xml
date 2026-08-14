@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profesor>
+    <nombre>Brandon Waldemar</nombre>
+    <apellidos>Martinez Cano</apellidos>
+    <fecha-de-nacimiento>
+        <dia>04</dia>
+        <mes>12</mes>
+        <año>2008</año>
+    </fecha-de-nacimiento>
+</profesor>

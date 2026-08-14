@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Brnadon Waldemar Martinez Cano-->
+<usuario>
+    <!--Subelementos de usuario-->
+    <id>6</id>
+    <nombre>Brandon Martinez</nombre>
+    <email>brandon@gmail.com</email>
+    <activo>true</activo>
+</usuario>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Brandon Waldemar Martinez Cano-->
+<!--se inicia la clase raiz-->
+<documento>
+    <!--Se inicia el elemento encabezadi-->
+    <encabezado>Guia de Instalacion</encabezado>
+    <!--Se incia el elemeto parrafo-->
+    <parrafo>Este es un parrafo de ejemplo 
+        que explica un paso del proceso</parrafo>
+    <!--Lista con atributo numerada-->
+    <lista numerada="si">
+        <!--subelementos item-->
+        <item>Paso 1: Conectar el equipo</item>
+        <item>Paso 2: Configurar la red</item>
+        <item>Paso 3: Verificar la conexion</item>
+    </lista>
+</documento>

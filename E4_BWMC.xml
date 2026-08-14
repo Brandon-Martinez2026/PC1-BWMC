@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Transferencia de datos-->
+<factura>
+    <fecha>13/08/2026</fecha>   
+    <cliente> 
+        <nombre>Brandon Martinez</nombre>
+        <id>CLT-06</id>
+    </cliente>
+    <total>1250.00</total>
+</factura>

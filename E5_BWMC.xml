@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Brandon Waldemar Martinez Cano-->
+<!--Se inicia la etiqueta raiz-->
+<productos>
+    <!--Se inicia el primer eloemento hijo-->
+    <producto>
+        <!--Sub elementos de producto-->
+        <id>101</id>
+        <marca>Nike</marca>
+        <categoria>Camiseta</categoria>
+        <precio>199.00</precio>
+    </producto>
+    <!--Segundo elemento hijo-->
+    <producto>
+        <!--Sub elementos-->
+        <id>102</id>
+        <marca>Adidas</marca>
+        <categoria>Sudadera</categoria>
+        <precio>299.00</precio>
+    </producto>
+</productos>
